@@ -1,0 +1,23 @@
+//homepage
+<%- include('../partials/header') %>
+<div class="container mt-4">
+  <h2>All Products</h2>
+  <form method="GET" class="mb-3">
+    <input type="text" name="keyword" placeholder="Search..." class="form-control" value="<%= typeof keyword !== 'undefined' ? keyword : '' %>">
+  </form>
+  <div class="row">
+    <% products.forEach(p => { %>
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <img src="/uploads/<%= p.image %>" class="card-img-top" alt="<%= p.name %>">
+          <div class="card-body">
+            <h5 class="card-title"><%= p.name %></h5>
+            <p class="card-text"><%= p.description.substring(0, 100) %>...</p>
+            <a href="/product/<%= p.slug %>" class="btn btn-primary">View</a>
+          </div>
+        </div>
+      </div>
+    <% }) %>
+  </div>
+</div>
+<%- include('../partials/header') %>
