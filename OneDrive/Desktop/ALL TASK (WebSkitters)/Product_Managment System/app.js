@@ -42,4 +42,4 @@ app.use('/', customerRoutes);
 const port = process.env.PORT || 3006;
 app.listen(port, () => {
   console.log(`server is listening on port ${port}`);
-});
+}); 

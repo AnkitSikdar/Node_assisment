@@ -12,4 +12,4 @@ router.get('/products/edit/:id', adminController.editForm);
 router.post('/products/edit/:id', upload.single('image'), adminController.update);
 router.post('/products/delete/:id', adminController.remove);
 
-module.exports=router
+module.exports=router 

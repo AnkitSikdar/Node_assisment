@@ -13,4 +13,4 @@ const storage = multer.diskStorage({
 
 const studentImageupload = multer({ storage: storage });
 
-module.exports=studentImageupload
+module.exports=studentImageupload 

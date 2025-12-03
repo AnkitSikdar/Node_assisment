@@ -6,3 +6,4 @@ router.get('/', customerController.home);
 router.get('/product/:slug', customerController.details);
 
 module.exports = router;
+ 

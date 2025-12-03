@@ -6,4 +6,4 @@ const productValidation = Joi.object({
   description: Joi.string().min(10).required(),
 });
 
-module.exports = productValidation;
+module.exports = productValidation;  
